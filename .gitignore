@@ -1,0 +1,30 @@
+# Build folders
+/build/
+/cmake-build-*/
+/out/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# Binaries
+*.out
+*.app
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Xcode
+DerivedData/
+*.xcworkspace
+xcuserdata/
+
+# Logs
+*.log
